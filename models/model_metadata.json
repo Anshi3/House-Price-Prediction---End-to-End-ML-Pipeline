@@ -1,0 +1,21 @@
+{
+    "model_name": "XGBoost",
+    "model_type": "XGBRegressor",
+    "test_r2": 0.8139727651084614,
+    "test_mae": 0.3323369570304026,
+    "test_rmse": 0.49373247695406974,
+    "features": [
+        "MedInc",
+        "HouseAge",
+        "AveRooms",
+        "AveBedrms",
+        "Population",
+        "AveOccup",
+        "Latitude",
+        "Longitude",
+        "RoomsPerBedroom",
+        "PeoplePerHouse",
+        "BedroomRatio"
+    ],
+    "trained_date": "2025-10-26 20:18:00"
+}
