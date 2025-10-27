@@ -1,7 +1,8 @@
 venv/
 __pycache__/
-*.pyc
-.ipynb_checkpoints/
-.DS_Store
 *.pkl
+*.dll
+*.csv
+*.h5
 *.log
+.DS_Store
